@@ -18,8 +18,6 @@ Some other data may be included later.
 
 6 Apr 2025
 
-***
-
 # 2018
 
 - The Sims
@@ -46,8 +44,6 @@ Some other data may be included later.
 - Taro
 - Leftover
 - Tricuspid
-
-***
 
 # 2019
 
@@ -91,3 +87,408 @@ Some other data may be included later.
 - Waffle
 - Cicada
 - Murraya
+- Papaya
+- Tecoma
+- Lolita
+- Kanoon
+- Centella
+- Gardenia
+- Venom
+- Arrietty
+- Ocean Wave
+- Thongmuan
+- Lichen
+- Atlantis
+- Prom
+- Pineapple
+- Verbena
+- Basket
+- Sea Anemone
+- Namfon
+- Trumpet
+- Rhododendron
+- Meteor
+- Anatta
+- Durian
+- Urchin
+- Drape
+- LED
+- Amethyst
+- Kryptonite
+- Sunyata
+- Morning
+- Saowaros
+- Lipstick
+- Nok
+- Comet
+- Sansevieria
+- Asparagus
+- Cancer
+- Claw
+- Precious
+- Plum
+- Heartbreak
+- Mangosteen
+- Fountain
+- Spatula
+- Collon
+- Inject
+- Beak
+- Ray
+- Lime
+- Batman
+- Yume
+- Skirt
+- Twin
+- Joy
+- Friendship
+- Zapota
+- Hippo
+- Expand
+- Beam
+- Coconut
+- Honeycrisp
+- Quenelle
+- Chilopoda
+- Hagibis
+- Carthamus
+- Aalaw
+- Quasar
+- Delight
+- Saturn
+- Dokmaichan
+- Blaze
+- Takoh
+- Sky
+- Conscious
+- Flaxseed
+- Hua Plee
+- Botan
+- Latch
+- Wormhole
+- Cone Cup
+- Rice
+
+# 2020
+
+- Nefertiti
+- Silvana Star
+- Prune
+- Torch
+- Pavement
+- Spear
+- Columbine
+- Fond
+- Victory
+- Penguin
+- Beetle
+- Drill
+- Rafflesia
+- Impala
+- Vanilla
+- Mayom
+- Vaccine
+- Maleficent
+- Cyanin
+- Nozzle
+- Cowling
+- Hungry Bird
+- Vine
+- Coronavirus
+- Garnet
+- Sweetheart
+- Lemon
+- Ruellia
+- Lamhab
+- Dandelion
+- Jumpsuit
+- Float Pocket
+- Pony
+- Corgi
+- Pipo
+- Sting
+- Fracture
+- Photo Frame
+- Lychee
+- Interstellar
+- Tambourine
+- Geode
+- Glaze Petal
+- Compass
+- Skunk
+- Fur Elise
+- Mini Heart
+- Sunflower Seed
+- Puppy Love
+- Teeth
+- Succulent
+- Blanket
+- Razor
+- Uranium
+- Ipomoea
+- Freshy
+- Bond
+- Namwaan
+- Satellite
+- Diamond
+- Ridge
+- Skrik
+- Strelitzia
+- Choux
+- Amabie
+- Canal
+- Ladder
+- Rabbit Ear
+- Horizon
+- Bubblegum
+- Labyrinth
+- Elytra
+- Cerebrum
+- Phi
+- Glory
+- Star Pocket
+- Isosceles
+- Socket
+- Soap
+- Muse
+- Psyche
+- Window
+- Goggles
+- Aubergine
+- Chisel
+- Ski
+- Olive
+- Closed Loop
+- Kite
+- Quadrant
+- Carnation
+- Mice
+- Royal
+- Samurai
+- Cocoon
+- Yuzu
+- Sleigh
+
+# 2021
+
+- Coffee Bean
+- Miki
+- Vapor
+- Equalizer
+- Scrunchie
+- Habitat
+- Pigeon
+- Inner Latch
+- Shroom
+- Tiny Cap
+- Rail
+- Canine
+- Coloring Cube
+- Cinderella
+- Pinch
+- Berlingot
+- Marine
+- Zongzi
+- Mosaic Box
+- Sheath
+- Wasp
+- Supernova
+- Little Hook
+- Ojo de Dios
+- Apollo
+- Blade Petal
+- Bodhi
+- Dodgeball
+- Party Hat
+- Evening
+- Chopstick
+- Pitahaya
+- Tart
+- Camouflage
+- Airborne
+- Charantia
+- Poppy
+- Womb
+- Crane
+- Roulette
+- Flamingo
+- BlackPink
+- Hatshepsut
+- Archaeopteryx
+- Tidy Star
+- Hoodie
+- Bay Leaf
+- Daisy
+- Dart Vader
+- Cotton
+- Ringo
+- Bozo
+- Hyacinth
+- Baboon
+- Macaw
+- Seagull
+- Sunflower B
+- Heart Clover
+- Puff
+- Bouquet
+- Croquette
+- Heat
+- Dew
+- Betta
+- Snapdragon
+- Aster
+- Shuriken
+- Triacon
+- Cupid
+- Pillar
+- Vampire
+- Roof
+- Bib
+- Guan Yin
+- Helium
+- Wrap Petal
+- Nypa
+- Buttercup
+- Trap
+- Secret Pocket
+- Medieval Star
+
+# 2022
+
+- Calotropis
+- Bamboo
+- Little Fin
+- Venus Slipper
+- Under Petal
+- Pistil
+- Checker Bow
+- Mirror Petal
+- Piranha
+- Double Slash
+- Color Slash
+- Overlap Hook
+- Antenna
+- Ylang Ylang
+- Star Vapor
+- Pixel
+- Azalea
+- Stagflation
+- Tipping Point
+- Lilith
+- Party Cup
+- Muqarnas
+- Laurel
+- Pansy
+- Fuchsia
+- Florarium
+- Juniper
+- Skew Bell
+- Fennec
+- Engage
+- Aleph-one
+- Lycoris
+- X-Pin
+- Lotus Crown
+- Dragon Egg
+- Sincere
+- Lit
+- Atmosphere
+- Echinopsis
+- Petrea
+- Sakura Bell
+- Arteries
+- Cliff
+- Nessie
+- Melody
+- Comfort
+
+# 2023
+
+- Ginkgo
+- Mystic Sakura
+- Parentheses
+- Slant Sonobe
+- Ferry
+- Voronoi
+- Carissa
+- Artichoke
+- Nadeshiko
+- Platycodon
+- Tent
+- Canopy
+- Florist
+- Upright
+- Snap Crimp
+- Wiggle Rose
+- Papilion
+- Togepi
+- Parachute
+- Kappa
+- Orca
+- Mont Blanc
+- Mystic Sunflower
+- Jack o'Lantern
+- Simple Mystic
+- Color Toridori
+- Kaleidoflor
+- Basmati Rose
+- Frill
+- Dracula
+- Two-Tone Star
+- Aperture
+- Caterpillar
+- Shovel
+- Trapezo
+
+# 2024
+
+- Button
+- Sunbeam
+- Juno
+- Millipede
+- Aquarius
+- Foliole
+- Leaf Snap
+- Hover Leaf
+- Tsumami Sakura
+- Cloak
+- Lollipop
+- Wedge Sakura
+- Aurora
+- Pecky
+- Nasturtium
+- Floppy Hat
+- Simple Hover
+- Little Wedge
+- Third Needle
+- Mahjong
+- Stamens
+- Octant
+- Double Hook
+- Triumph Tulip
+- Triumph Sun
+- Legume
+- Padding
+- Wedge Lily
+- Pagoda
+- Portal
+- Wedge Tato
+- Simple Loop
+- Gap Rose
+- Quincunx
+- Spinula
+- Monorail Star
+- Tendril
+- Icosidodecatron
+- Clap
+- Fugu
+- Rhinestone
+- Pothos
+- Ally
+- Dots
+- Incense
+- Duo Leaf
+- Palette
+- Napkin
+- Gnome
+- Mune no Sakura
