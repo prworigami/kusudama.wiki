@@ -1,6 +1,7 @@
 To connect 2 units, we put flap into pocket.\
 There are many ways to design flap and pocket.
 
+# Sonobe-style Unit
 For Sonobe-style unit, we depict as following:
 
 ```
@@ -19,8 +20,7 @@ The common methods are
 - Tab - flap is long under pocket to wrap around spike (1 &rarr; 3).
 - Hook - flap is hook into pocket on the right (4).
 
-***
-
+# Triangle-leg Unit
 For triangle-leg unit,
 
 ```
