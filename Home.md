@@ -21,29 +21,29 @@ Some other data may be included later.
 # 2018
 
 - The Sims
-- Murakami https://www.youtube.com/watch?v=sBni1oCSgb0
-- Peacock https://www.youtube.com/watch?v=sr_gFOVSwYk
-- Minnie https://www.youtube.com/watch?v=rbE-ZHwlclA
-- Ultraviolet https://www.youtube.com/watch?v=IgQJDhpLZ6c
-- Sentinel https://www.youtube.com/watch?v=EdYZZG3plkM
-- Calyx https://www.youtube.com/watch?v=dOWZgIC3EiM
-- Lion https://www.youtube.com/watch?v=BYgcltORQC4
-- Ixora https://www.youtube.com/watch?v=vejATIN_W2g
-- Honeybee https://www.youtube.com/watch?v=Oko_Fi0KrFk
-- Pulmonary https://www.youtube.com/watch?v=izhmjITcgrE
-- Lamduan https://www.youtube.com/watch?v=e7fUIjL7unE
-- Wireframe https://www.youtube.com/watch?v=xjZNuGaZeyU
-- Pandan https://www.youtube.com/watch?v=M4WzWZXREFE
-- Fireflies https://www.youtube.com/watch?v=8BarzM7hVXQ
-- Kitten https://www.youtube.com/watch?v=TbAZOk9YRLI
-- SailorVenus https://www.youtube.com/watch?v=b0CSuPdZ-3o
-- Universe https://www.youtube.com/watch?v=sOE863z3eD8
-- Bottle https://www.youtube.com/watch?v=WFdt3pHbO5s
-- SailorMoon https://www.youtube.com/watch?v=Y8K6iV4pYv8
-- Lemongrass https://www.youtube.com/watch?v=2oCeUczkNUk
-- Taro https://www.youtube.com/watch?v=t6helBWORQc
-- Leftover https://www.youtube.com/watch?v=3OTmjXcPPts
-- Tricuspid https://www.youtube.com/watch?v=4sUMSNPwSV4
+- Murakami [video](https://www.youtube.com/watch?v=sBni1oCSgb0)
+- Peacock [video](https://www.youtube.com/watch?v=sr_gFOVSwYk)
+- Minnie [video](https://www.youtube.com/watch?v=rbE-ZHwlclA)
+- Ultraviolet [video](https://www.youtube.com/watch?v=IgQJDhpLZ6c)
+- Sentinel [video](https://www.youtube.com/watch?v=EdYZZG3plkM)
+- Calyx [video](https://www.youtube.com/watch?v=dOWZgIC3EiM)
+- Lion [video](https://www.youtube.com/watch?v=BYgcltORQC4)
+- Ixora [video](https://www.youtube.com/watch?v=vejATIN_W2g)
+- Honeybee [video](https://www.youtube.com/watch?v=Oko_Fi0KrFk)
+- Pulmonary [video](https://www.youtube.com/watch?v=izhmjITcgrE)
+- Lamduan [video](https://www.youtube.com/watch?v=e7fUIjL7unE)
+- Wireframe [video](https://www.youtube.com/watch?v=xjZNuGaZeyU)
+- Pandan [video](https://www.youtube.com/watch?v=M4WzWZXREFE)
+- Fireflies [video](https://www.youtube.com/watch?v=8BarzM7hVXQ)
+- Kitten [video](https://www.youtube.com/watch?v=TbAZOk9YRLI)
+- SailorVenus [video](https://www.youtube.com/watch?v=b0CSuPdZ-3o)
+- Universe [video](https://www.youtube.com/watch?v=sOE863z3eD8)
+- Bottle [video](https://www.youtube.com/watch?v=WFdt3pHbO5s)
+- SailorMoon [video](https://www.youtube.com/watch?v=Y8K6iV4pYv8)
+- Lemongrass [video](https://www.youtube.com/watch?v=2oCeUczkNUk)
+- Taro [video](https://www.youtube.com/watch?v=t6helBWORQc)
+- Leftover [video](https://www.youtube.com/watch?v=3OTmjXcPPts)
+- Tricuspid [video](https://www.youtube.com/watch?v=4sUMSNPwSV4)
 
 # 2019
 
