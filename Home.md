@@ -21,176 +21,151 @@ Some other data may be included later.
 # 2018
 
 - The Sims
-- Murakami
-https://www.youtube.com/watch?v=sBni1oCSgb0
-- Peacock
-https://www.youtube.com/watch?v=sr_gFOVSwYk
-- Minnie
-https://www.youtube.com/watch?v=rbE-ZHwlclA
-- Ultraviolet
-https://www.youtube.com/watch?v=IgQJDhpLZ6c
-- Sentinel
-https://www.youtube.com/watch?v=EdYZZG3plkM
-- Calyx
-https://www.youtube.com/watch?v=dOWZgIC3EiM
-- Lion
-https://www.youtube.com/watch?v=BYgcltORQC4
-- Ixora
-https://www.youtube.com/watch?v=vejATIN_W2g
-- Honeybee
-https://www.youtube.com/watch?v=Oko_Fi0KrFk
-- Pulmonary
-https://www.youtube.com/watch?v=izhmjITcgrE
-- Lamduan
-https://www.youtube.com/watch?v=e7fUIjL7unE
-- Wireframe
-https://www.youtube.com/watch?v=xjZNuGaZeyU
-- Pandan
-https://www.youtube.com/watch?v=M4WzWZXREFE
-- Fireflies
-https://www.youtube.com/watch?v=8BarzM7hVXQ
-- Kitten
-https://www.youtube.com/watch?v=TbAZOk9YRLI
-- SailorVenus
-https://www.youtube.com/watch?v=b0CSuPdZ-3o
-- Universe
-https://www.youtube.com/watch?v=sOE863z3eD8
-- Bottle
-https://www.youtube.com/watch?v=WFdt3pHbO5s
-- SailorMoon
-https://www.youtube.com/watch?v=Y8K6iV4pYv8
-- Lemongrass
-https://www.youtube.com/watch?v=2oCeUczkNUk
-- Taro
-https://www.youtube.com/watch?v=t6helBWORQc
-- Leftover
-https://www.youtube.com/watch?v=3OTmjXcPPts
-- Tricuspid
-https://www.youtube.com/watch?v=4sUMSNPwSV4
+- Murakami https://www.youtube.com/watch?v=sBni1oCSgb0
+- Peacock https://www.youtube.com/watch?v=sr_gFOVSwYk
+- Minnie https://www.youtube.com/watch?v=rbE-ZHwlclA
+- Ultraviolet https://www.youtube.com/watch?v=IgQJDhpLZ6c
+- Sentinel https://www.youtube.com/watch?v=EdYZZG3plkM
+- Calyx https://www.youtube.com/watch?v=dOWZgIC3EiM
+- Lion https://www.youtube.com/watch?v=BYgcltORQC4
+- Ixora https://www.youtube.com/watch?v=vejATIN_W2g
+- Honeybee https://www.youtube.com/watch?v=Oko_Fi0KrFk
+- Pulmonary https://www.youtube.com/watch?v=izhmjITcgrE
+- Lamduan https://www.youtube.com/watch?v=e7fUIjL7unE
+- Wireframe https://www.youtube.com/watch?v=xjZNuGaZeyU
+- Pandan https://www.youtube.com/watch?v=M4WzWZXREFE
+- Fireflies https://www.youtube.com/watch?v=8BarzM7hVXQ
+- Kitten https://www.youtube.com/watch?v=TbAZOk9YRLI
+- SailorVenus https://www.youtube.com/watch?v=b0CSuPdZ-3o
+- Universe https://www.youtube.com/watch?v=sOE863z3eD8
+- Bottle https://www.youtube.com/watch?v=WFdt3pHbO5s
+- SailorMoon https://www.youtube.com/watch?v=Y8K6iV4pYv8
+- Lemongrass https://www.youtube.com/watch?v=2oCeUczkNUk
+- Taro https://www.youtube.com/watch?v=t6helBWORQc
+- Leftover https://www.youtube.com/watch?v=3OTmjXcPPts
+- Tricuspid https://www.youtube.com/watch?v=4sUMSNPwSV4
 
 # 2019
 
-- Champaka
-- Black Garlic
-- Chiroptera
-- Unicorn
-- Maple
-- Hydrangea
-- Pinnule
-- Periwinkle
-- Breeze
-- Frangipani
-- Goldfish
-- Miracle
-- Neptune
-- Umbrella
-- Kanzashi
-- Solitaire
-- Piglet
-- Harmony
-- Propeller
-- Sapphire
-- Holy Grail
-- Cactus
-- Arrow
-- Marigold
-- Cosmos
-- Stream
-- Juice
-- Kaffir
-- Stomata
-- Lily
-- Firework
-- Lightening
-- Greenery
-- Candy Corn
-- Sweet Potato
-- Embrace
-- Pinnate
-- Waffle
-- Cicada
-- Murraya
-- Papaya
-- Tecoma
-- Lolita
-- Kanoon
-- Centella
-- Gardenia
-- Venom
-- Arrietty
-- Ocean Wave
-- Thongmuan
-- Lichen
-- Atlantis
-- Prom
-- Pineapple
-- Verbena
-- Basket
-- Sea Anemone
-- Namfon
-- Trumpet
-- Rhododendron
-- Meteor
-- Anatta
-- Durian
-- Urchin
-- Drape
-- LED
-- Amethyst
-- Kryptonite
-- Sunyata
-- Morning
-- Saowaros
-- Lipstick
-- Nok
-- Comet
-- Sansevieria
-- Asparagus
-- Cancer
-- Claw
-- Precious
-- Plum
-- Heartbreak
-- Mangosteen
-- Fountain
-- Spatula
-- Collon
-- Inject
-- Beak
-- Ray
-- Lime
-- Batman
-- Yume
-- Skirt
-- Twin
-- Joy
-- Friendship
-- Zapota
-- Hippo
-- Expand
-- Beam
-- Coconut
-- Honeycrisp
-- Quenelle
-- Chilopoda
-- Hagibis
-- Carthamus
-- Aalaw
-- Quasar
-- Delight
-- Saturn
-- Dokmaichan
-- Blaze
-- Takoh
-- Sky
-- Conscious
-- Flaxseed
-- Hua Plee
-- Botan
-- Latch
-- Wormhole
-- Cone Cup
-- Rice
+- Champaka https://www.youtube.com/watch?v=DDlrGsIMqQg
+- Black Garlic https://www.youtube.com/watch?v=SsAO21K6qMc
+- Chiroptera https://www.youtube.com/watch?v=9rw9EGLroGA
+- Unicorn https://www.youtube.com/watch?v=9jFfuk5uZgA
+- Maple https://www.youtube.com/watch?v=-3V9_t2m6Tc
+- Hydrangea https://www.youtube.com/watch?v=PaTnWXp9qzA
+- Pinnule https://www.youtube.com/watch?v=I-1PaRLepUk
+- Periwinkle https://www.youtube.com/watch?v=QSbtHpsp9wE
+- Breeze https://www.youtube.com/watch?v=TzrobEM0oG0
+- Frangipani https://www.youtube.com/watch?v=vOKNLe8wCPM
+- Goldfish https://www.youtube.com/watch?v=iYoPSTHuuqk
+- Miracle https://www.youtube.com/watch?v=gzk5oZGpHAQ
+- Neptune https://www.youtube.com/watch?v=8BztJfxwwbs
+- Umbrella https://www.youtube.com/watch?v=_gGmHI0oh2Q
+- Kanzashi https://www.youtube.com/watch?v=O7Mq9RUzpQA
+- Solitaire https://www.youtube.com/watch?v=dX3buXkrJ68
+- Piglet https://www.youtube.com/watch?v=hXrPVUpA9oo
+- Harmony https://www.youtube.com/watch?v=qVtb6pZdA2g
+- Propeller https://www.youtube.com/watch?v=PDSWKr_TNrM
+- Sapphire https://www.youtube.com/watch?v=83gyCMAerbQ
+- Holy Grail https://www.youtube.com/watch?v=fmbn7pv7S9o
+- Cactus https://www.youtube.com/watch?v=pdtk6hJ1bls
+- Arrow https://www.youtube.com/watch?v=ERVE_bKlL14
+- Marigold https://www.youtube.com/watch?v=cZaC4RjNvOU
+- Cosmos https://www.youtube.com/watch?v=2qjiMvXpmgw
+- Stream 
+- Juice https://www.youtube.com/watch?v=9zH4dLcqWwE
+- Kaffir https://www.youtube.com/watch?v=RqA6FE02jvA
+- Stomata https://www.youtube.com/watch?v=QMkr5sAXeoU
+- Lily https://www.youtube.com/watch?v=AyJ5rN5mdhU
+- Firework https://www.youtube.com/watch?v=C1zgpfFcgg0
+- Greenery https://www.youtube.com/watch?v=W2A-eP7-nB4
+- Candy Corn https://www.youtube.com/watch?v=nyPNoCXPDUc
+- Sweet Potato https://www.youtube.com/watch?v=sGdHDlcr-QM
+- Embrace https://www.youtube.com/watch?v=2vpPDI4NNZ8
+- Pinnate https://www.youtube.com/watch?v=ss_NgnDkUS4
+- Waffle https://www.youtube.com/watch?v=hzjL9OLT5c8
+- Cicada https://www.youtube.com/watch?v=xM3IfGE8a2s
+- Murraya https://www.youtube.com/watch?v=yAdViLs6ySo
+- Papaya https://www.youtube.com/watch?v=wBL_2kTv3SA
+- Tecoma https://www.youtube.com/watch?v=tAde9gmwQcs
+- Lolita https://www.youtube.com/watch?v=foFAx1Mo8u4
+- Kanoon https://www.youtube.com/watch?v=XgOHl6xG2iY
+- Centella https://www.youtube.com/watch?v=tJ_-GoimJbE
+- Gardenia https://www.youtube.com/watch?v=T_DqWP6zKfs
+- Venom https://www.youtube.com/watch?v=IUd9o8i5hGU
+- Arrietty https://www.youtube.com/watch?v=_leg9sEx1aQ
+- Ocean Wave https://www.youtube.com/watch?v=zboJWtHp3QI
+- Thongmuan https://www.youtube.com/watch?v=wwCYmuikmN0
+- Lichen https://www.youtube.com/watch?v=YatiUwBwWhA
+- Atlantis https://www.youtube.com/watch?v=BNuyUlRw-Xc
+- Prom https://www.youtube.com/watch?v=MB9EtlRqDis
+- Pineapple https://www.youtube.com/watch?v=xQhJ_dxv4Iw
+- Verbena https://www.youtube.com/watch?v=T2_RYLnmq8g
+- Basket https://www.youtube.com/watch?v=6bgEmnHarU0
+- Sea Anemone https://www.youtube.com/watch?v=tzWlxrnT4ow
+- Namfon https://www.youtube.com/watch?v=UnXhPIE8Z4g
+- Trumpet https://www.youtube.com/watch?v=97PrY9OntJM
+- Rhododendron https://www.youtube.com/watch?v=wIPMLHEXMrg
+- Meteor https://www.youtube.com/watch?v=gyje4Wye8sM
+- Anatta https://www.youtube.com/watch?v=S1wFoJDlsq8
+- Durian https://www.youtube.com/watch?v=nwbMULPTAVc
+- Urchin https://www.youtube.com/watch?v=St26utPQXB0
+- Drape https://www.youtube.com/watch?v=CzKqM-H8ghs
+- LED https://www.youtube.com/watch?v=Y5oSNKOVwoI
+- Amethyst https://www.youtube.com/watch?v=JulfS5vn1vk
+- Kryptonite https://www.youtube.com/watch?v=WUbSzXWnCE0
+- Sunyata https://www.youtube.com/watch?v=V2lr6DMrlnk
+- Morning https://www.youtube.com/watch?v=BU4AXMha878
+- Saowaros https://www.youtube.com/watch?v=XncuuM2AdN0
+- Lipstick 
+- Nok https://www.youtube.com/watch?v=msQk2Plqgxw
+- Comet https://www.youtube.com/watch?v=F3zpsJ-dOr0
+- Sansevieria https://www.youtube.com/watch?v=BdGTSNZgFJI
+- Asparagus https://www.youtube.com/watch?v=16keZwxz824
+- Cancer https://www.youtube.com/watch?v=7-dq7N1znH0
+- Claw https://www.youtube.com/watch?v=pIp7JPVidaA
+- Precious https://www.youtube.com/watch?v=6hs6PKJ_oQA
+- Plum https://www.youtube.com/watch?v=fjXsawKb5dg
+- Heartbreak https://www.youtube.com/watch?v=76WbY2SGkLI
+- Mangosteen https://www.youtube.com/watch?v=qC_9PJ9VMIw
+- Fountain https://www.youtube.com/watch?v=V-TFtwLOUh8
+- Spatula https://www.youtube.com/watch?v=20aZiPEUjv0
+- Collon https://www.youtube.com/watch?v=zq1YC5LniL8
+- Inject https://www.youtube.com/watch?v=AlRfmy6RmEk
+- Beak https://www.youtube.com/watch?v=_5nQ6JFdijc
+- Ray https://www.youtube.com/watch?v=cRSr684J_UY
+- Lime https://www.youtube.com/watch?v=SPjVj8J-aW0
+- Batman https://www.youtube.com/watch?v=Wt5a6fsaIs8
+- Yume https://www.youtube.com/watch?v=psPuEyLrjSI
+- Skirt https://www.youtube.com/watch?v=sshD3O-x0Wg
+- Twin https://www.youtube.com/watch?v=g4s3r7IOO74
+- Joy https://www.youtube.com/watch?v=gLQNKKSZGFQ
+- Friendship https://www.youtube.com/watch?v=JXAlObIzIqY
+- Zapota https://www.youtube.com/watch?v=DzTTNVOxcpM
+- Hippo https://www.youtube.com/watch?v=c4sWM1uK-G4
+- Expand 
+- Beam https://www.youtube.com/watch?v=Z66f1A65E54
+- Coconut https://www.youtube.com/watch?v=eTftTm3LaDI
+- Honeycrisp https://www.youtube.com/watch?v=-kGbsYhrQQ8
+- Quenelle https://www.youtube.com/watch?v=pdK6oIh8JP4
+- Chilopoda https://www.youtube.com/watch?v=N1aiknRk9b8
+- Hagibis https://www.youtube.com/watch?v=drqW7yhy52A
+- Carthamus https://www.youtube.com/watch?v=LFl0y7QqPJ0
+- Aalaw https://www.youtube.com/watch?v=rB1N4VkOOM4
+- Quasar https://www.youtube.com/watch?v=I8IFWATFcOU
+- Delight https://www.youtube.com/watch?v=n82Ux2m7y10
+- Saturn https://www.youtube.com/watch?v=LJDxRWScXhw
+- Dokmaichan https://www.youtube.com/watch?v=3zBURtuwsPE
+- Blaze https://www.youtube.com/watch?v=mkrHLbUvsPI
+- Takoh https://www.youtube.com/watch?v=0NhCrU-x_n4
+- Conscious https://www.youtube.com/watch?v=owxkuW5vW5k
+- Flaxseed https://www.youtube.com/watch?v=K1H3it9MosA
+- Hua Plee https://www.youtube.com/watch?v=XXg5nYjcTbo
+- Botan https://www.youtube.com/watch?v=8mJf7mUdWXM
+- Latch https://www.youtube.com/watch?v=zV05ckd7pnE
+- Wormhole https://www.youtube.com/watch?v=zVh4d2C6ov8
+- Cone Cup https://www.youtube.com/watch?v=cwcsuh3-KJ8
+- Rice https://www.youtube.com/watch?v=BaTt6eb8hmA
 
 # 2020
 
