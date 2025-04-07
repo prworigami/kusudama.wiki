@@ -1,4 +1,3 @@
-# Base + 2 Pockets
 We can breakdown Sonobe unit into 3 separated parts, Base and 2 Pockets.\
 Base is (1:2) rectangle.\
 Pocket can be any size that fit into Base edge.
