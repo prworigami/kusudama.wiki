@@ -1,4 +1,3 @@
-# Flap and Pocket
 To connect 2 units, we put flap into pocket.\
 There are many ways to design flap and pocket.
 
