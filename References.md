@@ -1,3 +1,6 @@
+### Book Authors
+- Tomoko Fuse
+
 ### Creator's Homepage
 - Ekaterina Lukasheva [kusudama.me](https://kusudama.me)
 - Maria Sinayskaya [Go Origami](https://goorigami.com)
