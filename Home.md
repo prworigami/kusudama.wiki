@@ -18,6 +18,15 @@ Some other data may be included later.
 
 6 Apr 2025
 
+# Links
+- X: [@PrwOrigami](https://x.com/prworigami)
+- Instagram: [@prworigami2018](https://instagram.com/prworigami2018)
+- YouTube: [PrwOrigami](https://youtube.com/prworigami)
+- Kusudama Database: [s.prworigami.com](https://s.prworigami.com)
+- Official Shop: [shop.prworigami.com](https://shop.prworigami.com)
+- Ko-fi: [PrwOrigami](https://ko-fi.com/prworigami)
+- Etsy: [YuniOri](https://yuniori.etsy.com)
+
 # 2018
 
 - The Sims
