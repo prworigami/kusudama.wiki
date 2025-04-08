@@ -169,103 +169,101 @@ Some other data may be included later.
 
 # 2020
 
-- Nefertiti
-- Silvana Star
-- Prune
-- Torch
-- Pavement
-- Spear
-- Columbine
-- Fond
-- Victory
-- Penguin
-- Beetle
-- Drill
-- Rafflesia
-- Impala
-- Vanilla
-- Mayom
-- Vaccine
-- Maleficent
-- Cyanin
-- Nozzle
-- Cowling
-- Hungry Bird
-- Vine
-- Coronavirus
-- Garnet
-- Sweetheart
-- Lemon
-- Ruellia
-- Lamhab
-- Dandelion
-- Jumpsuit
-- Float Pocket
-- Pony
-- Corgi
-- Pipo
-- Sting
-- Fracture
-- Photo Frame
-- Lychee
-- Interstellar
-- Tambourine
-- Geode
-- Glaze Petal
-- Compass
-- Skunk
-- Fur Elise
-- Mini Heart
-- Sunflower Seed
-- Puppy Love
-- Teeth
-- Succulent
-- Blanket
-- Razor
-- Uranium
-- Ipomoea
-- Freshy
-- Bond
-- Namwaan
-- Satellite
-- Diamond
-- Ridge
-- Skrik
-- Strelitzia
-- Choux
-- Amabie
-- Canal
-- Ladder
-- Rabbit Ear
-- Horizon
-- Bubblegum
-- Labyrinth
-- Elytra
-- Cerebrum
-- Phi
-- Glory
-- Star Pocket
-- Isosceles
-- Socket
-- Soap
-- Muse
-- Psyche
-- Window
-- Goggles
-- Aubergine
-- Chisel
-- Ski
-- Olive
-- Closed Loop
-- Kite
-- Quadrant
-- Carnation
-- Mice
-- Royal
-- Samurai
-- Cocoon
-- Yuzu
-- Sleigh
+- Nefertiti [video](https://www.youtube.com/watch?v=jAhSMoinX_c)
+- Silvana Star [video](https://www.youtube.com/watch?v=GUlUMYYMc2A)
+- Prune 
+- Torch [video](https://www.youtube.com/watch?v=_NOiVO13zjA)
+- Pavement [video](https://www.youtube.com/watch?v=jnXRNiWZ7ig)
+- Spear [video](https://www.youtube.com/watch?v=Ie5DTS6FoJ4)
+- Columbine [video](https://www.youtube.com/watch?v=poFOXIzYvbQ)
+- Fond [video](https://www.youtube.com/watch?v=4Z7GTSmHH90)
+- Victory [video](https://www.youtube.com/watch?v=7HvugY7I3gE)
+- Penguin [video](https://www.youtube.com/watch?v=_RBvQ6p9DNw)
+- Beetle [video](https://www.youtube.com/watch?v=ZuT8hslvSZE)
+- Drill [video](https://www.youtube.com/watch?v=Ebk-VQ4uWq4)
+- Rafflesia [video](https://www.youtube.com/watch?v=obt-CL2Spb0)
+- Impala [video](https://www.youtube.com/watch?v=zSgD2ViAhuo)
+- Vanilla [video](https://www.youtube.com/watch?v=pnsYY6uib5E)
+- Mayom [video](https://www.youtube.com/watch?v=fpbnbzXAAe0)
+- Vaccine [video](https://www.youtube.com/watch?v=4THDHuP80F8)
+- Cyanin [video](https://www.youtube.com/watch?v=c29zpR5hfhc)
+- Nozzle [video](https://www.youtube.com/watch?v=y_-6rE0jip8)
+- Cowling [video](https://www.youtube.com/watch?v=yEymrjI60Q8)
+- Hungry Bird [video](https://www.youtube.com/watch?v=So-FUMGcey0)
+- Vine [video](https://www.youtube.com/watch?v=YrYsKnH501k)
+- Coronavirus [video](https://www.youtube.com/watch?v=uYy2W7IzlFI)
+- Garnet [video](https://www.youtube.com/watch?v=wM0pKF7J1yU)
+- Sweetheart [video](https://www.youtube.com/watch?v=Qjc1_ndM4ts)
+- Lemon [video](https://www.youtube.com/watch?v=2wB1A7kUGtQ)
+- Ruellia [video](https://www.youtube.com/watch?v=lIIunQVqkfA)
+- Lamhab [video](https://www.youtube.com/watch?v=jViGh1hD7gQ)
+- Dandelion [video](https://www.youtube.com/watch?v=WCvM1Xey-RQ)
+- Jumpsuit [video](https://www.youtube.com/watch?v=Sw2Gjgy6Pdo)
+- Float Pocket [video](https://www.youtube.com/watch?v=koBTfQzq2zs)
+- Pony [video](https://www.youtube.com/watch?v=jekYkEiq960)
+- Corgi [video](https://www.youtube.com/watch?v=RD91IAOvoac)
+- Pipo [video](https://www.youtube.com/watch?v=DydINg3R7m8)
+- Sting [video](https://www.youtube.com/watch?v=O0li0_TKB_Y)
+- Fracture [video](https://www.youtube.com/watch?v=0DT_Z2Sbu7E)
+- Photo Frame 
+- Lychee [video](https://www.youtube.com/watch?v=vOpFnR8NN90)
+- Interstellar [video](https://www.youtube.com/watch?v=cTn9C3i2aSE)
+- Tambourine [video](https://www.youtube.com/watch?v=2ZH7f_MgcSE)
+- Geode [video](https://www.youtube.com/watch?v=X3INGkYT-ws)
+- Glaze Petal [video](https://www.youtube.com/watch?v=ryxVGNFDA9E)
+- Compass [video](https://www.youtube.com/watch?v=pUh5AiOj8xw)
+- Skunk [video](https://www.youtube.com/watch?v=H9PxrJxeqkg)
+- Fur Elise [video](https://www.youtube.com/watch?v=zH_Hxzy2ywU)
+- Mini Heart [video](https://www.youtube.com/watch?v=O1zy03X2bXo)
+- Sunflower Seed [video](https://www.youtube.com/watch?v=GOoo3Wu8uOE)
+- Puppy Love [video](https://www.youtube.com/watch?v=MY9K617WJiU)
+- Teeth [video](https://www.youtube.com/watch?v=_keGwr1mjVE)
+- Succulent [video](https://www.youtube.com/watch?v=QPc12CfPJAc)
+- Blanket [video](https://www.youtube.com/watch?v=5PqV1yAdfvQ)
+- Razor [video](https://www.youtube.com/watch?v=8eRbNagml4A)
+- Uranium [video](https://www.youtube.com/watch?v=LnyvPzbkgG8)
+- Ipomoea [video](https://www.youtube.com/watch?v=mzLouCg5pwo)
+- Freshy [video](https://www.youtube.com/watch?v=XcnyGeSTsTA)
+- Bond [video](https://www.youtube.com/watch?v=wQHf3vlEYtc)
+- Namwaan [video](https://www.youtube.com/watch?v=ghRcL2gu7zI)
+- Satellite [video](https://www.youtube.com/watch?v=HinqN6Lhfj4)
+- Diamond [video](https://www.youtube.com/watch?v=hbFqNDPIeho)
+- Ridge [video](https://www.youtube.com/watch?v=jWj-Hnl5km4)
+- Skrik [video](https://www.youtube.com/watch?v=MFEy47HxgSE)
+- Strelitzia [video](https://www.youtube.com/watch?v=Z0JtX2gDDrc)
+- Choux [video](https://www.youtube.com/watch?v=gCOL2yvrhdA)
+- Amabie [video](https://www.youtube.com/watch?v=rygcOTPBI1E)
+- Canal [video](https://www.youtube.com/watch?v=jphbghx6vXA)
+- Ladder [video](https://www.youtube.com/watch?v=qmHz3KWQuZ8)
+- Rabbit Ear [video](https://www.youtube.com/watch?v=dcYnMzhhOQQ)
+- Horizon [video](https://www.youtube.com/watch?v=hH9C8nlBiS0)
+- Bubblegum [video](https://www.youtube.com/watch?v=2_ZjGIuooJE)
+- Labyrinth [video](https://www.youtube.com/watch?v=Lyxc0e8Wyh4)
+- Elytra [video](https://www.youtube.com/watch?v=yxEvn6pf2v4)
+- Cerebrum [video](https://www.youtube.com/watch?v=dFzj9JwqALQ)
+- Phi [video](https://www.youtube.com/watch?v=2el04cSw7E4)
+- Glory [video](https://www.youtube.com/watch?v=xWvfpBSodxc)
+- Star Pocket [video](https://www.youtube.com/watch?v=N41w446fEV4)
+- Isosceles [video](https://www.youtube.com/watch?v=8ttse8iPmNg)
+- Soap [video](https://www.youtube.com/watch?v=liTvn8G1H84)
+- Muse [video](https://www.youtube.com/watch?v=r1cSRbvC0-Q)
+- Psyche [video](https://www.youtube.com/watch?v=UJSUsS2xMxg)
+- Window [video](https://www.youtube.com/watch?v=rjXWlKnK94w)
+- Goggles [video](https://www.youtube.com/watch?v=PT0vrULA1lU)
+- Aubergine [video](https://www.youtube.com/watch?v=1tI1KfrsgZc)
+- Chisel [video](https://www.youtube.com/watch?v=_m9pbAQ2mo8)
+- Ski [video](https://www.youtube.com/watch?v=HuCxS-Jym4o)
+- Olive [video](https://www.youtube.com/watch?v=zUav5pw8z-w)
+- Closed Loop [video](https://www.youtube.com/watch?v=HTiznA7eG6c)
+- Kite [video](https://www.youtube.com/watch?v=fUo2fyy9MzE)
+- Quadrant [video](https://www.youtube.com/watch?v=0dM2qnOJODI)
+- Carnation [video](https://www.youtube.com/watch?v=iSKTA5f938k)
+- Mice [video](https://www.youtube.com/watch?v=VFUlUuTlyEM)
+- Royal [video](https://www.youtube.com/watch?v=bxvlnLYPfgI)
+- Samurai [video](https://www.youtube.com/watch?v=nxj_DSYJ2u0)
+- Cocoon [video](https://www.youtube.com/watch?v=Lj80HBNIn3s)
+- Yuzu [video](https://www.youtube.com/watch?v=cqL7WCQFbhU)
+- Sleigh [video](https://www.youtube.com/watch?v=QrqUNcDqGhQ)
 
 # 2021
 
