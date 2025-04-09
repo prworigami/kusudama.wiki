@@ -51,21 +51,28 @@ For example,
 - Mystic Sunflower a variation of Mystic Flower designed by Ekaterina Lukasheva.
 
 I am not sure how to deal with this issue.\
-Should I pay for copyright fee?
+Should I pay for copyright fee? And how much?
 
 ## Scenario D: false claim
 
 For example,
+- Mayom is Regenbogen designed by Maria Vakhrusheva.
+- Unicorn is Bascetta Star.
 - Wrap petal is Windflower designed by Vladimir Frolov.
 - Hyacinth is Hypericum designed by Vladimir Frolov.
 - Namwaan is no name designed by Natalia Romanenko.
 
-I refuse to change credits.
+I refuse to give credits.
 
 ## Scenario E: change model name
 
 For example,
 - Triple Gem (Sonobe Unit)
+- Spoon (Sunshine)
+- Chompoo (Rafaelita Curl)
+
+I think work name is not serious as long as proper credit written in the description.\
+But it is serious, so I cannot add work I did not design.
 
 # Permission
 There are 4 possibilities:
