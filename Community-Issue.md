@@ -70,6 +70,8 @@ For example,
 - Triple Gem (Sonobe Unit)
 - Spoon (Sunshine)
 - Chompoo (Rafaelita Curl)
+- Chanomyen (Three Sisters of Cherry Blossom)
+- Cheese (Three Blades Pinwheel)
 
 I think work name is not serious as long as proper credit written in the description.\
 But it is serious, so I cannot add work I did not design.
