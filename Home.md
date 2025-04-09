@@ -412,92 +412,99 @@ Some other data may be included later.
 - Comfort
 
 # 2023
-
+- Clownfish
 - Ginkgo
-- Mystic Sakura
-- Parentheses
-- Slant Sonobe
+- Mystic Sakura [video](https://www.youtube.com/watch?v=9yppp488cMo)
+- Parentheses [video](https://www.youtube.com/watch?v=ZrPYvw278A4)
+- Slant Sonobe [video](https://www.youtube.com/watch?v=nqXip6kn0nk)
+- Gutter
+- Rim Pocket
+- Prunus
+- Twin Curl
+- Edge Grip
 - Ferry
 - Voronoi
-- Carissa
-- Artichoke
-- Nadeshiko
-- Platycodon
-- Tent
-- Canopy
-- Florist
-- Upright
-- Snap Crimp
-- Wiggle Rose
-- Papilion
-- Togepi
-- Parachute
-- Kappa
-- Orca
-- Mont Blanc
-- Mystic Sunflower
-- Jack o'Lantern
-- Simple Mystic
-- Color Toridori
-- Kaleidoflor
-- Basmati Rose
-- Frill
-- Dracula
-- Two-Tone Star
-- Aperture
-- Caterpillar
-- Shovel
-- Trapezo
+- Carissa [video](https://www.youtube.com/watch?v=CvqDkOYP9Xw)
+- Artichoke [video](https://www.youtube.com/watch?v=-TiKW5vgOH8)
+- Nadeshiko [video](https://www.youtube.com/watch?v=sOVviPk5UdU)
+- Platycodon [video](https://www.youtube.com/watch?v=_XBec4W7pQg)
+- Tent [video](https://www.youtube.com/watch?v=4wXTlLGLq1s)
+- Canopy [video](https://www.youtube.com/watch?v=CG6AXu1-BWs)
+- Florist [video](https://www.youtube.com/watch?v=BqH7iArXFDQ)
+- Upright [video](https://www.youtube.com/watch?v=l3aTQYkSurg)
+- Double Star
+- Snap Crimp [video](https://www.youtube.com/watch?v=D9-upbEMnQE)
+- Wiggle Rose [video](https://www.youtube.com/watch?v=szG2kEsjwOM)
+- Winky Pocket
+- Papilion [video](https://www.youtube.com/watch?v=gVSHcKsvEE0)
+- Togepi [video](https://www.youtube.com/watch?v=ko6YaqilKIM)
+- Parachute [video](https://www.youtube.com/watch?v=VvmNw01rfEU)
+- Kappa [video](https://www.youtube.com/watch?v=xTGVKxJJkOA)
+- Orca [video](https://www.youtube.com/watch?v=cQOSH0FwY74)
+- Mont Blanc [video](https://www.youtube.com/watch?v=J9XRHBlQjWA)
+- Mystic Sunflower [video](https://www.youtube.com/watch?v=qO_IYqzLeGA)
+- Jack o'Lantern [video](https://www.youtube.com/watch?v=huuP6mb_Jhk)
+- Simple Mystic [video](https://www.youtube.com/watch?v=uB97jPFpsFc)
+- Color Toridori [video](https://www.youtube.com/watch?v=w3YIPIxViFo)
+- Kaleidoflor [video](https://www.youtube.com/watch?v=dy8Og_QsR4k)
+- Basmati Rose [video](https://www.youtube.com/watch?v=ur6ubaj101w)
+- Frill [video](https://www.youtube.com/watch?v=XWyH5xN0Avc)
+- Dracula [video](https://www.youtube.com/watch?v=Kw4kgNavlnE)
+- Two-Tone Star [video](https://www.youtube.com/watch?v=0vujZKDStr4)
+- Aperture [video](https://www.youtube.com/watch?v=kWCeZ5MglZY)
+- Caterpillar [video](https://www.youtube.com/watch?v=BAP6LmzfzN0)
+- Shovel [video](https://www.youtube.com/watch?v=eiliUh4CkPA)
+- Trapezo [video](https://www.youtube.com/watch?v=1Fb1rnbe1MY)
 
 # 2024
 
 - Button
 - Sunbeam
-- Juno
-- Millipede
-- Aquarius
-- Foliole
-- Leaf Snap
-- Hover Leaf
-- Tsumami Sakura
-- Cloak
-- Lollipop
-- Wedge Sakura
-- Aurora
-- Pecky
-- Nasturtium
-- Floppy Hat
-- Simple Hover
+- Juno [video](https://www.youtube.com/watch?v=85Z0XE55uUk)
+- Millipede [video](https://www.youtube.com/watch?v=SNV3zX2IgOo)
+- Aquarius [video](https://www.youtube.com/watch?v=ZOCKQ5z5A-c)
+- Foliole [video](https://www.youtube.com/watch?v=zm3LlJ9iM5A)
+- Leaf Snap 
+- Hover Leaf [video](https://www.youtube.com/watch?v=0bU4odfxl44)
+- Tsumami Sakura [video](https://www.youtube.com/watch?v=rFVy5gbiPl8)
+- Cloak [video](https://www.youtube.com/watch?v=3OTpesjdsws)
+- Lollipop [video](https://www.youtube.com/watch?v=wrozitQ5njQ)
+- Wedge Sakura [video](https://www.youtube.com/watch?v=6tX7mvRnrwk)
+- Aurora [video](https://www.youtube.com/watch?v=w1khQgFSC1s)
+- Pecky [video](https://www.youtube.com/watch?v=0390SbgUhRU)
+- Nasturtium [video](https://www.youtube.com/watch?v=kl2WRgcn2eE)
+- Floppy Hat [video](https://www.youtube.com/watch?v=V2NpGtNnX1Q)
+- Simple Hover 
 - Little Wedge
 - Third Needle
-- Mahjong
-- Stamens
-- Octant
+- Mahjong [video](https://www.youtube.com/watch?v=YAlIAMlSJws)
+- Stamens [video](https://www.youtube.com/watch?v=FSZw4RRzNOY)
+- Octant 
 - Double Hook
-- Triumph Tulip
+- Triumph Tulip [video](https://www.youtube.com/watch?v=8HTJRrhBHJo)
 - Triumph Sun
-- Legume
-- Padding
-- Wedge Lily
-- Pagoda
-- Portal
-- Wedge Tato
-- Simple Loop
-- Gap Rose
+- Legume [video](https://www.youtube.com/watch?v=fgaXcrV8bjY)
+- Padding [video](https://www.youtube.com/watch?v=_kU-cyn2FwM)
+- Wedge Lily [video](https://www.youtube.com/watch?v=X1Qy4GWhWyg)
+- Pagoda [video](https://www.youtube.com/watch?v=X5nBuioQVWc)
+- Portal [video](https://www.youtube.com/watch?v=BISkdGPdpbk)
+- Wedge Tato [video](https://www.youtube.com/watch?v=hjoWLr1RjCU)
+- Simple Loop [video](https://www.youtube.com/watch?v=kFmBrovyzFc)
+- Gap Rose [video](https://www.youtube.com/watch?v=ozK7aGlLeiM)
 - Quincunx
-- Spinula
-- Monorail Star
-- Tendril
+- Spinula [video](https://www.youtube.com/watch?v=1JSyjk_eSK4)
+- Monorail Star [video](https://www.youtube.com/watch?v=APFfn9A32G0)
+- Tendril [video](https://www.youtube.com/watch?v=mkXtJBegWcY)
 - Icosidodecatron
 - Clap
 - Fugu
-- Rhinestone
+- Rhinestone [video](https://www.youtube.com/watch?v=bjyHj0fxsqE)
 - Pothos
 - Ally
-- Dots
-- Incense
-- Duo Leaf
-- Palette
-- Napkin
+- Dots [video](https://www.youtube.com/watch?v=Su8CHLFNSU8)
+- Incense [video](https://www.youtube.com/watch?v=T7ZcfzszBfA)
+- Duo Leaf [video](https://www.youtube.com/watch?v=8uQPSLkoKrE)
+- Palette [video](https://www.youtube.com/watch?v=9TaYypGzVQU)
+- Napkin [video](https://www.youtube.com/watch?v=nPkTD6HK8ZA)
 - Gnome
 - Mune no Sakura
