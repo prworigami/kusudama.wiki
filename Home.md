@@ -359,49 +359,54 @@ Some other data may be included later.
 
 # 2022
 
-- Calotropis
-- Bamboo
-- Little Fin
-- Venus Slipper
-- Under Petal
-- Pistil
-- Checker Bow
-- Mirror Petal
-- Piranha
-- Double Slash
+- Calotropis [video](https://www.youtube.com/watch?v=lHhhs-eW8vs)
+- Bamboo [video](https://www.youtube.com/watch?v=kwMCB1-vRao)
+- Little Fin [video](https://www.youtube.com/watch?v=pTmezlbyM4I)
+- Venus Slipper [video](https://www.youtube.com/watch?v=BJCFc8hEkGY)
+- Under Petal [video](https://www.youtube.com/watch?v=AvYt5ZvcpcQ)
+- Pistil [video](https://www.youtube.com/watch?v=BjSRYC7y1MU)
+- Checker Bow [video](https://www.youtube.com/watch?v=y1PE5KhHr8s)
+- Mirror Petal [video](https://www.youtube.com/watch?v=qdmoAwZ_UDQ)
+- Piranha [video](https://www.youtube.com/watch?v=kWzBHqHDlXU)
+- Double Slash [video](https://www.youtube.com/watch?v=TKA-C16A9-Y)
 - Color Slash
-- Overlap Hook
-- Antenna
-- Ylang Ylang
-- Star Vapor
-- Pixel
-- Azalea
-- Stagflation
-- Tipping Point
-- Lilith
-- Party Cup
-- Muqarnas
-- Laurel
-- Pansy
-- Fuchsia
-- Florarium
-- Juniper
-- Skew Bell
-- Fennec
-- Engage
-- Aleph-one
-- Lycoris
-- X-Pin
-- Lotus Crown
-- Dragon Egg
-- Sincere
-- Lit
+- Overlap Hook [video](https://www.youtube.com/watch?v=oXP9TD_cS0Q)
+- Antenna [video](https://www.youtube.com/watch?v=cVr1VGyyO2Y)
+- Ylang Ylang [video](https://www.youtube.com/watch?v=_d8iubZ9fZQ)
+- Star Vapor [video](https://www.youtube.com/watch?v=9I9bTIunieE)
+- Pixel [video](https://www.youtube.com/watch?v=_FkyY0sDy-c)
+- Azalea [video](https://www.youtube.com/watch?v=r7JasAT6xmM)
+- Stagflation [video](https://www.youtube.com/watch?v=6TcaYop4Gbg)
+- Tipping Point [video](https://www.youtube.com/watch?v=oGTKRvtOXE0)
+- Lilith [video](https://www.youtube.com/watch?v=xZBVQFLTrM0)
+- Party Cup [video](https://www.youtube.com/watch?v=yjprqSWed6k)
+- Muqarnas [video](https://www.youtube.com/watch?v=zSiqKP94GzU)
+- Laurel [video](https://www.youtube.com/watch?v=8xyJr8oYGQ0)
+- Pansy [video](https://www.youtube.com/watch?v=ZAwuiE48SGY)
+- Fuchsia [video](https://www.youtube.com/watch?v=glKkox56hhI)
+- Florarium [video](https://www.youtube.com/watch?v=OYwenRmxB2U)
+- Juniper [video](https://www.youtube.com/watch?v=_jQJfP9oRks)
+- Skew Bell [video](https://www.youtube.com/watch?v=XbatXWkyIGc)
+- Fennec [video](https://www.youtube.com/watch?v=WpjcX80z_UM)
+- Engage [video](https://www.youtube.com/watch?v=4gNiS-xkB74)
+- Aleph-one [video](https://www.youtube.com/watch?v=067Y6_p-wLI)
+- Lycoris [video](https://www.youtube.com/watch?v=XQHFrliUvUs)
+- X-Pin [video](https://www.youtube.com/watch?v=Yag4ymTMUg0)
+- Lotus Crown [video](https://www.youtube.com/watch?v=AIQNxG95vUw)
+- Dragon Egg [video](https://www.youtube.com/watch?v=kAeP5zgiOl8)
+- Sincere [video](https://www.youtube.com/watch?v=BG92NwsCdzo)
+- Lit [video](https://www.youtube.com/watch?v=jI32fkE9Lr8)
 - Atmosphere
-- Echinopsis
-- Petrea
+- Echinopsis [video](https://www.youtube.com/watch?v=iaZdKksCBK8)
+- Petrea [video](https://www.youtube.com/watch?v=E086AOTgrAI)
+- Strap Flower
+- Vallaris
 - Sakura Bell
+- Microflora
 - Arteries
 - Cliff
+- Sunken Splash
+- Hug Unit
 - Nessie
 - Melody
 - Comfort
