@@ -7,14 +7,13 @@ There are 4 possibilities:
 3. It is not my design, and I say it is not my design.
 4. It is not my design, but I say it is my design.
 
-## Scenario A: the same structure
-
 For example,
 1. Fairy Ear designed by me
 2. Fairy Ear designed by Ekaterina Lukasheva
 3. Centaurea Flower designed by Ekaterina Lukasheva
 4. Centaurea Flower designed by me
 
+## Scenario A: the same structure
 (1) and (3) are true,\
 (2) and (4) are false.\
 But Fairy Ear is the same structure as Centaurea Flower,\
@@ -73,7 +72,7 @@ For example,
 - Chanomyen (Three Sisters of Cherry Blossom)
 - Cheese (Three Blades Pinwheel)
 
-I think work name is not serious as long as proper credit written in the description.\
+I think work name is not serious as long as proper credits written in the description.\
 But it is serious, so I cannot add work I did not design.
 
 # Permission
