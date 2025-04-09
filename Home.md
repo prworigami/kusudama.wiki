@@ -276,87 +276,86 @@ Some other data may be included later.
 
 # 2021
 
-- Coffee Bean
-- Miki
-- Vapor
-- Equalizer
-- Scrunchie
-- Habitat
+- Coffee Bean [video](https://www.youtube.com/watch?v=hGOsCHqH9Xg)
+- Miki [video](https://www.youtube.com/watch?v=0JkeCnVwDzE)
+- Vapor [video](https://www.youtube.com/watch?v=GGMzzCyKkac)
+- Equalizer [video](https://www.youtube.com/watch?v=afUInHT0fwI)
+- Scrunchie [video](https://www.youtube.com/watch?v=3DNUDQIRJEQ)
+- Habitat [video](https://www.youtube.com/watch?v=uQ34dJQbqPQ)
 - Pigeon
-- Inner Latch
-- Shroom
-- Tiny Cap
-- Rail
-- Canine
-- Coloring Cube
-- Cinderella
-- Pinch
-- Berlingot
-- Marine
-- Zongzi
-- Mosaic Box
-- Sheath
-- Wasp
-- Supernova
-- Little Hook
-- Ojo de Dios
-- Apollo
-- Blade Petal
-- Bodhi
-- Dodgeball
-- Party Hat
-- Evening
-- Chopstick
-- Pitahaya
-- Tart
-- Camouflage
-- Airborne
-- Charantia
-- Poppy
-- Womb
-- Crane
-- Roulette
-- Flamingo
-- BlackPink
-- Hatshepsut
-- Archaeopteryx
-- Tidy Star
-- Hoodie
-- Bay Leaf
-- Daisy
-- Dart Vader
-- Cotton
-- Ringo
-- Bozo
-- Hyacinth
-- Baboon
-- Macaw
-- Seagull
-- Sunflower B
-- Heart Clover
-- Puff
-- Bouquet
-- Croquette
-- Heat
-- Dew
-- Betta
-- Snapdragon
-- Aster
-- Shuriken
-- Triacon
-- Cupid
-- Pillar
-- Vampire
-- Roof
-- Bib
-- Guan Yin
-- Helium
-- Wrap Petal
-- Nypa
-- Buttercup
-- Trap
-- Secret Pocket
-- Medieval Star
+- Inner Latch [video](https://www.youtube.com/watch?v=pCU_anV77tA)
+- Shroom [video](https://www.youtube.com/watch?v=H0G5kq5aaSg)
+- Tiny Cap [video](https://www.youtube.com/watch?v=Jn7OJgqCjtI)
+- Rail [video](https://www.youtube.com/watch?v=MfM0bkCbSsg)
+- Canine [video](https://www.youtube.com/watch?v=q6XTioQdhyo)
+- Coloring Cube [video](https://www.youtube.com/watch?v=vpsujlVj27Y)
+- Cinderella [video](https://www.youtube.com/watch?v=0LwbbiLyVL0)
+- Pinch [video](https://www.youtube.com/watch?v=62VaX46OoHc)
+- Berlingot [video](https://www.youtube.com/watch?v=oQn3kKQslNM)
+- Marine [video](https://www.youtube.com/watch?v=mJU9jX4D0qk)
+- Zongzi [video](https://www.youtube.com/watch?v=H27D6Y8LwXE)
+- Mosaic Box [video](https://www.youtube.com/watch?v=Dvq5uK_bvUo)
+- Sheath [video](https://www.youtube.com/watch?v=3dpLxTd5J1o)
+- Wasp [video](https://www.youtube.com/watch?v=LDS_H8hChKs)
+- Supernova [video](https://www.youtube.com/watch?v=vWom4VXzXnU)
+- Little Hook [video](https://www.youtube.com/watch?v=jklzmSMlV3o)
+- Ojo de Dios [video](https://www.youtube.com/watch?v=bNoWru6Hh4E)
+- Apollo [video](https://www.youtube.com/watch?v=av3AnJY-lO4)
+- Blade Petal [video](https://www.youtube.com/watch?v=jNDwOOb2GHQ)
+- Bodhi [video](https://www.youtube.com/watch?v=VdZDRNoKfYs)
+- Party Hat [video](https://www.youtube.com/watch?v=JsZ3J9s4Omo)
+- Evening [video](https://www.youtube.com/watch?v=jdxF1-d0pHM)
+- Chopstick [video](https://www.youtube.com/watch?v=h-B3QW-bjJo)
+- Pitahaya [video](https://www.youtube.com/watch?v=J7jETIxigA4)
+- Tart [video](https://www.youtube.com/watch?v=Y61qCOVdRIw)
+- Camouflage [video](https://www.youtube.com/watch?v=rNjcjpX4qUk)
+- Airborne [video](https://www.youtube.com/watch?v=fMKc9zpX_ZA)
+- Charantia [video](https://www.youtube.com/watch?v=lPBitKf8o94)
+- Poppy [video](https://www.youtube.com/watch?v=7VaAbPzmYvQ)
+- Womb [video](https://www.youtube.com/watch?v=m3ZPFtDmEWE)
+- Crane [video](https://www.youtube.com/watch?v=ovceb42YPoY)
+- Roulette [video](https://www.youtube.com/watch?v=Tyb-daLMERA)
+- Flamingo [video](https://www.youtube.com/watch?v=8TdNilLgask)
+- BlackPink [video](https://www.youtube.com/watch?v=Xuv9YrVbfvg)
+- Hatshepsut [video](https://www.youtube.com/watch?v=_d89Ogdb16Q)
+- Archaeopteryx [video](https://www.youtube.com/watch?v=XmqQYPCB2Uk)
+- Tidy Star [video](https://www.youtube.com/watch?v=ylb3tYdsuhQ)
+- Hoodie [video](https://www.youtube.com/watch?v=PpkPCX_esxY)
+- Bay Leaf [video](https://www.youtube.com/watch?v=ao-m71bFcrw)
+- Daisy [video](https://www.youtube.com/watch?v=UJXAjt8kK8M)
+- Dart Vader [video](https://www.youtube.com/watch?v=1POUjeldV_k)
+- Cotton [video](https://www.youtube.com/watch?v=UIG5t1pTbqA)
+- Ringo [video](https://www.youtube.com/watch?v=-qMVstl6iFE)
+- Bozo [video](https://www.youtube.com/watch?v=HYp-VfxfwZ4)
+- Hyacinth [video](https://www.youtube.com/watch?v=ijcCqg9iWOk)
+- Baboon [video](https://www.youtube.com/watch?v=kk7kBKPwqrg)
+- Macaw [video](https://www.youtube.com/watch?v=PGjGNuj_i08)
+- Seagull [video](https://www.youtube.com/watch?v=-84XhWnQjVk)
+- Sunflower B [video](https://www.youtube.com/watch?v=4_rGLYZgBCU)
+- Heart Clover [video](https://www.youtube.com/watch?v=rR1kyHU7q_A)
+- Puff [video](https://www.youtube.com/watch?v=9MSsoQBLf0E)
+- Bouquet [video](https://www.youtube.com/watch?v=KBkdvLFHcx8)
+- Croquette [video](https://www.youtube.com/watch?v=rQ6zS2hIlB4)
+- Heat [video](https://www.youtube.com/watch?v=FbokAGEd2T4)
+- Dew [video](https://www.youtube.com/watch?v=0q-1zbLIrxQ)
+- Betta [video](https://www.youtube.com/watch?v=U81KNNBYGwo)
+- Snapdragon [video](https://www.youtube.com/watch?v=E_d42g_Ck1I)
+- Aster [video](https://www.youtube.com/watch?v=HZNsFGFP_1o)
+- Shuriken [video](https://www.youtube.com/watch?v=YvajNR-M5oo)
+- Triacon 
+- Cupid [video](https://www.youtube.com/watch?v=pgYLkjON1G4)
+- Pillar [video](https://www.youtube.com/watch?v=a0XCF_PBe_s)
+- Vampire [video](https://www.youtube.com/watch?v=6aMZspDzp2w)
+- Roof [video](https://www.youtube.com/watch?v=-KqQdvaH07o)
+- Bib [video](https://www.youtube.com/watch?v=-yAFYr5z7SM)
+- Guan Yin [video](https://www.youtube.com/watch?v=NV0ZQ-4RCzg)
+- Helium [video](https://www.youtube.com/watch?v=5me76QN96LI)
+- Wrap Petal [video](https://www.youtube.com/watch?v=b5JpYTc8NU8)
+- Nypa [video](https://www.youtube.com/watch?v=yXHq9jpzMfI)
+- Buttercup [video](https://www.youtube.com/watch?v=zNWv61-VHQQ)
+- Trap [video](https://www.youtube.com/watch?v=h-FMx8S4Lb8)
+- Secret Pocket [video](https://www.youtube.com/watch?v=FoIb8KEMJ0I)
+- Medieval Star [video](https://www.youtube.com/watch?v=2ayoVw7i4Z4)
 
 # 2022
 
