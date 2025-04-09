@@ -2,10 +2,12 @@ Permission and copyright are sensitive words in origami community. There is an a
 
 # Credit
 There are 4 possibilities:
-1. It is your design, and you say it is your design.
-2. It is your design, but you say it is not your design.
-3. It is not your design, and you say it is not your design.
-4. It is not your design, but you say it is your design.
+1. It is my design, and I say it is my design.
+2. It is my design, but I say it is not my design.
+3. It is not my design, and I say it is not my design.
+4. It is not my design, but I say it is my design.
+
+## Scenario A: the same structure
 
 For example,
 1. Fairy Ear designed by me
@@ -23,6 +25,47 @@ The popularity of creator name may be misused.
 
 For Fairy Ear, I give all credit to Centaurea Flower,\
 but (1) is still true.
+
+Similar cases:
+- Sprout (Morion designed by Natalia Romanenko)
+- Kumiko (Carreau designed by Natalia Romanenko)
+- Lunar (Fortuna designed by Maria Vakhrusheva)
+- Overdose (Vertigo designed by Maria Vakhrusheva)
+
+## Scenario B: credit to different artist
+
+For example,
+- kawaii pastime writes Regenbogen designed by Maria Vakhrusheva,\
+but the video is a tutorial of Shuriken designed by Prw.
+
+I will not disturb kawaii pastime to tell that it is my design,\
+but I wrote about it on my X account.
+
+## Scenario C: did not ask for permission
+
+I add a variation but did not ask for a permission to make YouTube videos.
+
+For example,
+- Maleficent a variation of Daffodil designed by Meenakshi Mukerji.
+- Joseph a variation of Josephine designed by Natalia Romanenko.
+- Mystic Sunflower a variation of Mystic Flower designed by Ekaterina Lukasheva.
+
+I am not sure how to deal with this issue.\
+Should I pay for copyright fee?
+
+## Scenario D: false claim
+
+For example,
+- Wrap petal is Windflower designed by Vladimir Frolov.
+- Hyacinth is Hypericum designed by Vladimir Frolov.
+- Namwaan is no name designed by Natalia Romanenko.
+
+I refuse to change credits.
+
+## Scenario E: change model name
+
+For example,
+- Triple Gem (Sonobe Unit)
 
 # Permission
 There are 4 possibilities:
